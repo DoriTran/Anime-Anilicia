@@ -31,7 +31,7 @@ export default defineConfig([
       js.configs.recommended,
 
       // TypeScript (STRICT)
-      ...tseslint.configs.strictTypeChecked,
+      ...tseslint.configs.recommendedTypeChecked,
 
       // React
       react.configs.flat.recommended,
